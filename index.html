@@ -251,17 +251,18 @@
             <div class="order__form-aside-header">
                <h3>انتخاب سرویس</h3>
             </div>
-            <div class="order__form-aside-options">
-               <button class="btn order__form-aside-button-active">
+            <div class="order__form-aside-options" id="orderButtonsContainer">
+               <!-- class="btn order__form-aside-button-active" -->
+               <button class="btn" data-service="follower">
                   فالوور
                </button>
-               <button class="btn">
+               <button class="btn" data-service="like">
                   لایک
                </button>
-               <button class="btn">
+               <button class="btn" data-service="comment">
                   کامنت
                </button>
-               <button class="btn">
+               <button class="btn" data-service="view">
                   بازدید پست
                </button>
             </div>
@@ -273,24 +274,24 @@
          <div class="order__form-body">
             <div class="form-body__header">
                <div class="form-body__header__icon">
-                  <img src="./assets/images/3d-services-icons/follower-3d.webp" alt="follower-3d-icon">
+                  <img id="orderIcon" src="./assets/images/3d-services-icons/follower-3d.webp" alt="follower-3d-icon">
                </div>
                <div class="form-body__header__title">
-                  <h3>
+                  <h3 id="orderTitle">
                      سفارش فالوور
                   </h3>
-                  <p>
-                     با وارد کردن آیدی اینستاگرام و تعداد فالوور موردنظر، درخواست خود را ثبت کنید.
+                  <p id="orderDescription">
+                     با وارد کردن آیدی اینستاگرام و تعداد فالوور مورد نظر، درخواست خود را ثبت کنید.
                   </p>
                </div>
             </div>
             <hr>
             <form action="" method="post">
-               <label for="username">
+               <label id="orderUsernameLabel" for="username">
                   نام کاربری خود را وارد کنید:
                </label>
                <input type="text" id="username" name="username" placeholder="Username" required>
-               <p>
+               <p id="orderRadioLabel">
                   تعداد فالوور درخواستی را انتخاب کنید:
                </p>
                <div class="form-body__quantity">
