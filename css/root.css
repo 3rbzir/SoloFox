@@ -1,0 +1,86 @@
+/* Vazirmatn - Persian */
+@font-face {
+  font-family: "vazir";
+  src: url("../assets/fonts/vazir.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Inter - English body */
+@font-face {
+  font-family: "inter";
+  src: url("../assets/fonts/inter.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Quicksand - English headings */
+@font-face {
+  font-family: "quicksand";
+  src: url("../assets/fonts/quicksand.woff2") format("woff2");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Font Variables */
+:root {
+  --font-persian: "vazir", sans-serif;
+  --font-english: "inter", sans-serif;
+  --font-heading: "quicksand", sans-serif;
+
+  --p-c: rgb(255, 30, 0);
+  --s-c: rgb(218, 165, 32);
+
+  --p-c-10: rgba(255, 30, 0, 0.1);
+  --p-c-20: rgba(255, 30, 0, 0.2);
+  --p-c-30: rgba(255, 30, 0, 0.3);
+  --p-c-40: rgba(255, 30, 0, 0.4);
+  --p-c-50: rgba(255, 30, 0, 0.5);
+  --p-c-60: rgba(255, 30, 0, 0.6);
+  --p-c-70: rgba(255, 30, 0, 0.7);
+  --p-c-80: rgba(255, 30, 0, 0.8);
+  --p-c-90: rgba(255, 30, 0, 0.9);
+
+  --s-c-10: rgba(218, 165, 32, 0.1);
+  --s-c-20: rgba(218, 165, 32, 0.2);
+  --s-c-30: rgba(218, 165, 32, 0.3);
+  --s-c-40: rgba(218, 165, 32, 0.4);
+  --s-c-50: rgba(218, 165, 32, 0.5);
+  --s-c-60: rgba(218, 165, 32, 0.6);
+  --s-c-70: rgba(218, 165, 32, 0.7);
+  --s-c-80: rgba(218, 165, 32, 0.8);
+  --s-c-90: rgba(218, 165, 32, 0.9);
+
+
+  /* --bg: rgb(17, 19, 21); */
+  --bg: #000;
+  --c-bg: rgb(13, 17, 20);
+
+  --c-bg-gradient: linear-gradient(145deg, rgba(25, 29, 32, .95), rgba(12, 15, 18, .98));
+
+  --txt-color: rgb(154, 159, 165);
+  --h-txt-color: rgb(241, 242, 243);
+
+  --border: rgb(43, 48, 53);
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  /* user-select: none; */
+  scroll-behavior: smooth;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+::selection {
+  background-color: black;
+  color: white;
+}

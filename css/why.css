@@ -1,0 +1,53 @@
+.why {
+    /* min-height: 100vh; */
+    padding: 0 0 5rem;
+}
+
+.why__header>h2 {
+    text-align: center;
+    padding-top: 3rem;
+    color: var(--h-txt-color);
+}
+
+.why__lists {
+    padding: 3rem;
+}
+
+.why-cards>div>svg {
+    width: 1.7rem;
+    height: 1.7rem;
+}
+
+.why-cards>h3 {
+    color: var(--h-txt-color);
+    text-align: center;
+    padding: .1rem;
+    font-size: 1.25rem;
+    font-weight: 400;
+}
+
+.why-cards>p {
+    text-align: justify;
+    margin-top: 1rem;
+    font-size: .9rem;
+    padding: 2rem 1rem;
+    line-height: 2;
+}
+
+.why__footer {
+    width: 94%;
+    margin-inline: auto;
+}
+
+.why__footer>p {
+    padding: 1rem;
+    border: 4px solid var(--p-c);
+    border-top: none;
+    border-bottom: none;
+    display: inline-block;
+    background-image: linear-gradient(to left, var(--p-c-10), transparent, var(--p-c-10));
+    color: var(--h-txt-color);
+    font-size: 1rem;
+    margin-top: 2rem;
+    line-height: 2.5;
+}

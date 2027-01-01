@@ -1,0 +1,42 @@
+.services {
+    background-color: #000;
+    padding: 0 0 3rem;
+}
+
+/* .services__header {} */
+.services__header>h2 {
+    text-align: center;
+    color: var(--h-txt-color);
+}
+
+.services__list {
+    padding: 3rem 5%;
+}
+
+.service-card>h3 {
+    color: var(--h-txt-color);
+    text-align: center;
+    padding: .1rem;
+    font-size: 1.25rem;
+    font-weight: 400;
+}
+
+.service-card>p {
+    text-align: justify;
+    margin-top: 1rem;
+    font-size: .9rem;
+    padding: .5rem 1rem;
+    line-height: 2;
+}
+
+/* .service-card__icon {} */
+
+.service-card__icon>svg {
+    width: 1.7rem;
+    height: 1.7rem;
+}
+
+.service-card:hover .service-card__icon {
+    transform: scale(1.04);
+    background-color: var(--p-c-20);
+}

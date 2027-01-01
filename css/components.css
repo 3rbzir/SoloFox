@@ -1,0 +1,66 @@
+.btn {
+    all: unset;
+    box-sizing: border-box;
+}
+
+.header-notes {
+    padding: 1rem;
+    margin-right: 1rem;
+    border-right: 4px solid var(--s-c);
+    display: inline-block;
+    background-image: linear-gradient(to left, var(--s-c-20), transparent);
+    margin-top: 2rem;
+}
+
+.lists-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+}
+
+.list-cards {
+    padding: 1rem;
+    border-radius: 1.25rem;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    background: var(--c-bg-gradient);
+    transition: transform 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.list-cards::before {
+    content: '';
+    z-index: -1;
+    pointer-events: none;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-top: 1px solid var(--border);
+    transition: width .3s ease;
+}
+
+.list-cards:hover::before {
+    width: 100%;
+}
+
+.list-cards:hover {
+    transform: translateY(-7px);
+}
+
+.svg-parents {
+    width: 3rem;
+    height: 3rem;
+    margin: 0 auto 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--p-c);
+    background-color: var(--p-c-10);
+    border: 1px solid var(--p-c-20);
+    border-radius: .7rem;
+    transition: transform .3s ease, background-color .3s ease;
+}
